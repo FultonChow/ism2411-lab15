@@ -15,4 +15,3 @@ The analysis loads `data/clean_sales.csv`, prints results for six exercises, and
 3. Distribution of order values
 4. Total revenue by product category
 
-Run the script before submitting to generate or refresh all four PNG files. Review the chart findings and reflection comments before submission.
