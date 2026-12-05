@@ -6,7 +6,7 @@ Run: `python aggregate.py`
 
 Install dependencies if needed: `python -m pip install pandas matplotlib seaborn`
 
-The analysis loads `data/clean_sales.csv` (copied from Lab 14), prints results for six exercises, and saves four charts to `charts/`.
+The analysis loads `data/clean_sales.csv`, prints results for six exercises, and saves four charts to `charts/`.
 
 ## What the charts answer
 
