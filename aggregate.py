@@ -87,9 +87,13 @@ print(f"Q6: Highest average order value — {summary['average_order_value'].idxm
 # ========================================
 # Q7 — Reflection / Self-assessment
 # ========================================
-# 1. Charts use descriptive titles, labeled axes and appropriate chart types.
-#    Review the PNGs to determine if the key result is readable in ten seconds.
-# 2. Q1, Q2 and Q3's numerical findings print above; use these values when
-#    explaining the results in context, not merely as isolated statistics.
-# 3. The challenging part was deciding which business question each aggregation
-#    and chart should answer. These skills will be useful for the capstone.
+# 1. I think the charts are easy to understand because they have clear
+#    titles and labels that show what the data means.
+
+# 2. The South had the most revenue at $605,454.95. December was the
+#    best month, with revenue 26.5% above average. The average order
+#    was $409.32, while the median was $144.99.
+
+# 3. The hardest part was figuring out which charts worked best for
+#    each question. This lab helped me better understand how to
+#    organize and present data for the capstone.
